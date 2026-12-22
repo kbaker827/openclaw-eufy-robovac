@@ -1,5 +1,7 @@
 # openclaw-eufy-robovac
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 OpenClaw skill for controlling Eufy RoboVac robot vacuums via the Eufy Home API.
 
 ## Features
